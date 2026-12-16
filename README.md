@@ -8,7 +8,7 @@ Webpage for deliverables for my final project for CPSC 4791.
 
 I drew out the engine diagram below. Some things are a bit jumbled, but it roughly covers everything.
 
-!(architecture.jpeg)
+![architecture](./architecture.jpeg)
 
 ## Engine Documentation
 
