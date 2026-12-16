@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8"/>
+		<title>Class MovementStateMachine</title>
+		<link rel="stylesheet" type="text/css" href="../../../styles/ddox.css"/>
+		<link rel="stylesheet" href="../../../prettify/prettify.css" type="text/css"/>
+		<script type="text/javascript" src="../../../scripts/jquery.js">/**/</script><script type="text/javascript" src="../../../scripts/ddox.js">/**/</script>
+	</head>
+	<body onload="setupDdox();">
+		<nav id="main-nav">
+			<noscript>
+				<p style="color: red">The search functionality needs JavaScript enabled</p>
+			</noscript>
+			<div id="symbolSearchPane" style="display: none">
+				<form action="#" method="GET">
+					<input id="symbolSearch" type="text" name="q" placeholder="Search for symbols" autocomplete="off" onchange="performSymbolSearch(40);" onkeypress="this.onchange();" onpaste="this.onchange();" oninput="this.onchange();"/>
+				</form>
+				<ul id="symbolSearchResults" class="symbolList" style="display: none"></ul><script type="application/javascript" src="../../../symbols.js"></script><script type="application/javascript">var symbolSearchRootDir = "../../../";
+$('#symbolSearchPane').show();</script>
+			</div>
+			<ul class="tree-view">
+				<li class="tree-view collapsed">
+					<div class="package ">editor
+					</div>
+			<ul class="tree-view">
+				<li class="tree-view collapsed">
+					<div class="package ">gui
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../editor/gui/font.html">font</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../editor/gui/ui.html">ui</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../editor/gui/ui_layout.html">ui_layout</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../editor/gui/ui_render.html">ui_render</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">hierarchy
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../editor/hierarchy/scene_editor.html">scene_editor</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">inspector
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../editor/inspector/property_editor.html">property_editor</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../editor/model.html">model</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../editor/playtest.html">playtest</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view ">
+					<div class="package ">engine
+					</div>
+			<ul class="tree-view">
+				<li class="tree-view collapsed">
+					<div class="package ">audio
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/audio/audio_player.html">audio_player</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/audio/audio_settings.html">audio_settings</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/audio/scene_audio.html">scene_audio</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">core
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/core/commands.html">commands</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/core/events.html">events</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/core/frame_timing.html">frame_timing</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/core/game_application.html">game_application</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/core/game_context.html">game_context</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view ">
+					<div class="package ">gameplay
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/gameplay/danger.html">danger</a>
+					</div>
+				</li>
+				<li>
+					<div class="module selected">
+						<a href="../../../engine/gameplay/movement_state.html">movement_state</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/gameplay/platformer.html">platformer</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/gameplay/platformer_factories.html">platformer_factories</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">graphics
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/graphics/camera.html">camera</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/graphics/color.html">color</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/graphics/palette.html">palette</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/graphics/render_components.html">render_components</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">input
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/input/input_bindings.html">input_bindings</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/input/keyboard_input.html">keyboard_input</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">levels
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/levels/game_definition.html">game_definition</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/levels/game_progress.html">game_progress</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/levels/game_session.html">game_session</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/levels/level.html">level</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/levels/tile_queries.html">tile_queries</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">physics
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/physics/collision.html">collision</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/physics/physics_body.html">physics_body</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/physics/physics_settings.html">physics_settings</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">resources
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/resources/resource_manager.html">resource_manager</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/resources/texture.html">texture</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/resources/wav_asset.html">wav_asset</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">scripting
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/scripting/patrol_script.html">patrol_script</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/scripting/respawn_script.html">respawn_script</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/scripting/script_component.html">script_component</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/scripting/script_registry.html">script_registry</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/scripting/wall_patrol_script.html">wall_patrol_script</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">world
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../engine/world/component_registry.html">component_registry</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/world/game_object.html">game_object</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/world/math2d.html">math2d</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/world/object_definition.html">object_definition</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/world/scene.html">scene</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../engine/world/transform.html">transform</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+			</ul>
+				</li>
+				<li class="tree-view collapsed">
+					<div class="package ">game
+					</div>
+			<ul class="tree-view">
+				<li>
+					<div class="module ">
+						<a href="../../../game/launcher.html">launcher</a>
+					</div>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../game/runtime.html">runtime</a>
+					</div>
+				</li>
+			</ul>
+				</li>
+				<li>
+					<div class="module ">
+						<a href="../../../app.html">app</a>
+					</div>
+				</li>
+			</ul>
+		</nav>
+		<div id="main-contents">
+			<h1>Class MovementStateMachine</h1><p>Selects and updates the player movement state.
+</p>
+			<div class="prototype">
+				<code class="lang-d">
+					<div class="single-prototype">
+			<span class="kwd">class</span> <span class="typ">MovementStateMachine</span><span class="pun">;</span>
+					</div>
+				</code>
+			</div>
+			
+			<footer>
+				<table class="license-info">
+					<tr>
+						<th>Authors</th>
+						<td>
+							
+						</td>
+					</tr>
+					<tr>
+						<th>Copyright</th>
+						<td>
+							
+						</td>
+					</tr>
+					<tr>
+						<th>License</th>
+						<td>
+							
+						</td>
+					</tr>
+				</table>
+				<p class="faint">Generated using the DDOX documentation generator</p>
+			</footer>
+		</div>
+	</body>
+</html>
