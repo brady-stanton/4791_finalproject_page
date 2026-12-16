@@ -14,6 +14,9 @@ The engine's API documentation provides information about its modules, classes, 
 
 The game I created with my engine has its full build in "ChromaticGame". From this directory, simply running the executable with ./prog_game should launch the game, which has 4 distinct levels.
 
+Or, you can download a ZIP of this file here:
+[Download](ChromaticGame.zip)
+
 ## Post Mortem
 
 I added many of the design patterns that we discussed over the course of this class to my engine. These have made it quite robust and able to handle additions of new features fairly easily, but I ended up spending the vast majority of my time on this rather than using the systems in very cool ways. I would have liked to spend more time designing a better game using my engine.
