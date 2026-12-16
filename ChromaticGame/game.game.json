@@ -1,0 +1,44 @@
+{
+  "format": "platformer-game-v1",
+  "startLevel": "meadow",
+  "levels": [
+    {
+      "id": "meadow",
+      "path": "levels/level_001.json"
+    },
+    {
+      "id": "ember",
+      "path": "levels/level_002.json"
+    },
+    {
+      "id": "tower",
+      "path": "levels/level_003.json"
+    },
+    {
+      "id": "victory",
+      "path": "levels/level_004.json"
+    }
+  ],
+  "connections": [
+    {
+      "from": "meadow",
+      "exit": "eastGate",
+      "to": "ember"
+    },
+    {
+      "from": "ember",
+      "exit": "towerGate",
+      "to": "tower"
+    },
+    {
+      "from": "tower",
+      "exit": "summitGate",
+      "to": "victory"
+    },
+    {
+      "from": "victory",
+      "exit": "replay",
+      "to": "meadow"
+    }
+  ]
+}
