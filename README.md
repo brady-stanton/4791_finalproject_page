@@ -23,6 +23,9 @@ The game I created with my engine has its full build in "ChromaticGame". From th
 Or, you can download a ZIP of this file here:
 [Download](ChromaticGame.zip)
 
+I have also added the entire Engine folder from my final project as a ZIP to this repo for demonstration purposes. That can be downloaded below:
+[Download](Engine.zip)
+
 ## Post Mortem
 
 I added many of the design patterns that we discussed over the course of this class to my engine. These have made it quite robust and able to handle additions of new features fairly easily, but I ended up spending the vast majority of my time on this rather than using the systems in very cool ways. I would have liked to spend more time designing a better game using my engine.
