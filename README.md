@@ -16,6 +16,12 @@ The engine's API documentation provides information about its modules, classes, 
 
 [Full engine documentation](docs/index.html)
 
+## Demo Video
+
+A recorded 3-minute demonstration of my engine as well as the small game I built with it is linked below. The video does show many features of the engine, but not everything. It also does not highlight exactly how everything is implemented - the implementation details can be found of course in the full code, as well as the documentation.
+
+[Game Engine Demo](https://youtu.be/VELw9kqqt8I)
+
 ## Game Build
 
 The game I created with my engine has its full build in "ChromaticGame". From this directory, simply running the executable with ./prog_game should launch the game, which has 4 distinct levels.
